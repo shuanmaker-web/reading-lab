@@ -839,6 +839,72 @@ const CF=[
     en:['The idea was first [[conceived]] by two high school students.','Two high school students were the first to [[conceive]] the idea.'],
     keys:[['構想出(點子)','conceive an idea'],['最早是由…','was first conceived by… / were the first to V']]}
   ]}
+ ]},
+{id:'cfx1',name:'shed / shield / shelter / shade',type:'拼字相近',
+ note:'都是 sh- 開頭。shed = 流出、脫落、擺脫(名詞是小棚屋);shield = 像盾一樣擋住保護;shelter = 遮風避雨的地方、收容所;shade = 擋住陽光的陰涼處、色調。',
+ tip:'shed 掉一層(淚、葉、皮、體重);shield 一面盾;shelter 一個能躲進去的家;shade 一片樹蔭',
+ quick:[['流(淚)、落葉、蛻皮、擺脫;shed light on… 闡明;小棚屋','shed'],['像盾一樣擋在前面保護(shield A from B);盾牌','shield'],['可以躲進去的地方:避難、收容所(take shelter from…)','shelter'],['擋住陽光的陰涼處(in the shade);顏色的深淺','shade']],
+ words:[
+  {w:'shed',pos:'vt. / n.',zh:'流(淚)、脫落、擺脫;小棚屋',forms:'shed – shed – shed(三態同形)',
+   core:'核心是「讓東西從身上離開」:流淚、落葉、蛻皮、甩掉體重。shed light on… = 闡明、讓人更了解…(閱讀測驗常見)。名詞 a shed = 放工具的小棚屋。',
+   pats:['shed tears 流淚','shed leaves / skin 落葉/蛻皮','shed a few pounds 減掉幾磅','shed light on… 闡明…','a tool shed 工具小屋'],
+   ex:[['Many trees [[shed]] their leaves in autumn.','許多樹在秋天落葉。'],['The new study [[sheds]] light on how sleep affects memory.','這項新研究闡明了睡眠如何影響記憶。']]},
+  {w:'shield',pos:'n. / vt.',zh:'盾牌、防護物;保護、遮擋',forms:'shield – shielded – shielded',
+   core:'像一面盾擋在前面:shield A from B = 保護 A 不受 B 傷害(或不被看見)。名詞可指盾牌或防護罩。',
+   pats:['shield A from B 保護 A 免於 B','a face shield 防護面罩','act as a shield against… 作為抵擋…的屏障'],
+   ex:[['Parents cannot [[shield]] their children from every problem.','父母無法保護孩子免於所有問題。'],['The police held up their [[shields]] to block the stones.','警察舉起盾牌擋住石頭。']]},
+  {w:'shelter',pos:'n. / vt.',zh:'避難所、收容所、遮蔽;庇護、遮蔽',forms:'shelter – sheltered – sheltered;adj. sheltered(受保護的)',
+   core:'「可以躲進去、遮風避雨的地方」,也是人的基本需求:food, clothing and shelter(食衣住)。take / seek shelter from… = 躲避…;animal shelter = 動物收容所。',
+   pats:['take / seek shelter from the rain 躲雨','an animal shelter 動物收容所','a homeless shelter 遊民收容所','food, clothing and shelter 食衣住','live a sheltered life 過著受保護的生活'],
+   ex:[['We took [[shelter]] under a bridge when the storm hit.','暴風雨來襲時,我們在橋下躲雨。'],['She adopted a dog from an animal [[shelter]].','她從動物收容所領養了一隻狗。']]},
+  {w:'shade',pos:'n. / vt.',zh:'陰涼處、遮陽物;色調、深淺;遮蔭',forms:'shade – shaded – shaded;adj. shady(陰涼的)',
+   core:'擋住陽光後的「陰涼處」,常用 in the shade(不可數)。shadow 則是有輪廓的「影子」。另指同一顏色的深淺:a darker shade of blue。',
+   pats:['sit in the shade 坐在陰涼處','the shade of a tree 樹蔭','a lampshade 燈罩','a lighter / darker shade of… 較淺/深的…色'],
+   ex:[['It\'s too hot here. Let\'s sit in the [[shade]].','這裡太熱了,我們坐到陰涼處吧。'],['The wall was painted a soft [[shade]] of green.','牆壁漆成柔和的綠色。']]}
+ ],
+ traps:[
+  ['The study shields light on the causes of the disease.','The study [[sheds]] light on the causes of the disease.','「闡明」是固定說法 shed light on…。'],
+  ['He shedded tears when he heard the news.','He [[shed]] tears when he heard the news.','shed 三態同形:shed – shed – shed。'],
+  ['We took shade from the rain under a tree.','We took [[shelter]] from the rain under a tree.','躲雨 → take shelter from the rain;shade 只擋陽光。'],
+  ['It\'s so hot. Let\'s sit in the shadow.','It\'s so hot. Let\'s sit in the [[shade]].','乘涼的「陰涼處」→ shade;shadow 是有形狀的影子。']
+ ],
+ mcq:[
+  {q:'Many trees ___ their leaves in autumn to save water.',a:'shed',o:['shield','shade','shed','shelter'],zh:'許多樹在秋天落葉以保存水分。',why:'落葉 → shed leaves。',add:1},
+  {q:'The police held up their ___ to protect themselves from the stones.',a:'shields',o:['sheds','shades','shelters','shields'],zh:'警察舉起盾牌保護自己不被石頭砸到。',why:'盾牌 → shield。',add:1},
+  {q:'When it started to rain, we took ___ in a small café.',a:'shelter',o:['shade','shelter','shield','shed'],zh:'開始下雨時,我們躲進一家小咖啡店。',why:'躲雨、避難 → take shelter。',add:1},
+  {q:'It was so hot that everyone sat in the ___ of a big tree.',a:'shade',o:['shelter','shed','shade','shield'],zh:'天氣熱到大家都坐在大樹的樹蔭下。',why:'擋陽光的陰涼處 → the shade of a tree。',add:1},
+  {q:'This new research ___ light on why some people never feel full.',a:'sheds',o:['shields','sheds','shades','shelters'],zh:'這項新研究闡明了為什麼有些人總是吃不飽。',why:'闡明 → shed light on…。',add:1},
+  {q:'The farmer keeps his tools in a wooden ___ behind the house.',a:'shed',o:['shade','shield','shelter','shed'],zh:'農夫把工具放在屋後的木造小棚屋裡。',why:'放工具的小棚屋 → a tool shed。',add:1},
+  {q:'More than 200 dogs are waiting for new homes at the animal ___.',a:'shelter',o:['shed','shelter','shade','shield'],zh:'動物收容所裡有超過兩百隻狗在等待新家。',why:'動物收容所 → animal shelter。',add:1},
+  {q:'Wearing a mask can help ___ you from germs in the air.',a:'shield',o:['shed','shade','shield','shelter'],zh:'戴口罩可以幫忙保護你不受空氣中的病菌侵害。',why:'保護 A 免於 B → shield A from B。',add:1},
+  {q:'The dress comes in several ___ of blue, from light to dark.',a:'shades',o:['shields','sheds','shades','shelters'],zh:'這件洋裝有好幾種深淺不同的藍色。',why:'顏色的深淺 → shades of blue。',add:1},
+  {q:'He ___ tears of joy when he heard that he had passed the exam.',a:'shed',o:['shed','shaded','shielded','sheltered'],zh:'聽到自己考試通過時,他流下喜悅的淚水。',why:'流淚 → shed tears;shed 三態同形。',add:1}
+ ],
+ tr:[
+  {topic:'天氣與避難',items:[
+   {zh:'颱風來襲時,許多居民被迫離開家園,到附近的學校避難。',
+    en:['When the typhoon struck, many residents were forced to leave their homes and take [[shelter]] in nearby schools.','Many residents had to leave their homes and seek [[shelter]] in local schools when the typhoon hit.'],
+    keys:[['(颱風)來襲','strike / hit'],['被迫…','be forced to V'],['避難','take / seek shelter']]},
+   {zh:'夏天午後天氣炎熱,許多人寧願待在樹蔭下,也不願在大太陽下走路。',
+    en:['On hot summer afternoons, many people would rather stay in the [[shade]] of trees than walk under the burning sun.','On summer afternoons, many people prefer staying in the [[shade]] to walking in the hot sun.'],
+    keys:[['樹蔭','the shade of trees'],['寧願 A 也不願 B','would rather A than B / prefer V-ing to V-ing']]}
+  ]},
+  {topic:'保護與成長',items:[
+   {zh:'父母無法保護孩子免於所有挫折,但可以教他們如何面對失敗。',
+    en:['Parents cannot [[shield]] their children from every setback, but they can teach them how to deal with failure.','Although parents are unable to [[shield]] their kids from all difficulties, they can show them how to face failure.'],
+    keys:[['保護 A 免於 B','shield A from B'],['挫折','setback / difficulty'],['面對失敗','deal with / face failure']]},
+   {zh:'動物收容所希望更多人以領養代替購買。',
+    en:['The animal [[shelter]] hopes that more people will adopt pets instead of buying them.','Animal [[shelters]] encourage people to adopt pets rather than buy them.'],
+    keys:[['動物收容所','animal shelter'],['以 A 代替 B','A instead of B / A rather than B']]}
+  ]},
+  {topic:'研究與改變',items:[
+   {zh:'這項研究有助於說明為什麼青少年常常睡不夠。',
+    en:['This study helps [[shed]] light on why teenagers often do not get enough sleep.','The research [[sheds]] light on why many teens lack sleep.'],
+    keys:[['闡明、說明','shed light on…'],['睡不夠','not get enough sleep / lack sleep']]},
+   {zh:'為了在比賽前減掉幾公斤,他戒掉了吃宵夜的習慣。',
+    en:['To [[shed]] a few kilograms before the competition, he gave up the habit of eating late-night snacks.','He broke his habit of having midnight snacks so that he could [[shed]] a few kilos before the game.'],
+    keys:[['減掉幾公斤','shed a few kilograms'],['戒掉…的習慣','give up / break the habit of V-ing'],['宵夜','late-night snacks']]}
+  ]}
  ]}
 
 ];
