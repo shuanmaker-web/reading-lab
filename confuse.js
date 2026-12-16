@@ -369,7 +369,7 @@ const CF=[
   ]}
  ]},
 
-{id:'cfg72',name:'precede / proceed / process / progress / proceeds',type:'拼字相近',
+{id:'cfg72',name:'precede / proceed / process / progress',type:'拼字相近',
  note:'precede = 在…之前(pre- 之前);proceed = 繼續進行、前往(proceed to / with);process = 過程;處理、加工;progress = 進步、進展(不可數);proceeds = (名詞,永遠用複數)收益、所得,重音在前。',
  tip:'pre- 之前 → precede;pro- 向前 → proceed、progress;拼字:proceed 是 -ceed(雙 e),precede 是 -cede(單 e);proceed 加 s 變名詞 proceeds = 收益(賣東西「進來」的錢)',
  quick:[['在…之前(時間、順序)','precede'],['繼續進行(with)、前往(to)','proceed'],['一連串步驟的過程;處理資料、加工食物','process'],['進步、進展(不可數);進行中 in progress','progress'],['義賣、活動、銷售得到的收益(複數名詞)','proceeds']],
@@ -381,7 +381,11 @@ const CF=[
   {w:'proceed',pos:'vi.',zh:'繼續進行、(接著)前往',forms:'proceed – proceeded – proceeded;n. procedure(程序)、proceeds(收益)',
    core:'不及物動詞,不直接接受詞:proceed with + 事情(繼續進行)、proceed to + 地點(前往)、proceed to V(接著做)。拼字是 -ceed,兩個 e。',
    pats:['proceed with the plan 繼續進行計畫','proceed to Gate 5 前往 5 號登機門','proceed to V 接著做…','proceed as planned 照計畫進行'],
-   ex:[['After a short rest, we will [[proceed]] to the top of the mountain.','休息一下之後,我們會繼續往山頂前進。'],['Despite the rain, they decided to [[proceed]] with the game.','儘管下雨,他們仍決定繼續比賽。']]},
+   ex:[['After a short rest, we will [[proceed]] to the top of the mountain.','休息一下之後,我們會繼續往山頂前進。'],['Despite the rain, they decided to [[proceed]] with the game.','儘管下雨,他們仍決定繼續比賽。']],
+   sub:{w:'proceeds',pos:'n.(複數)',zh:'收益、所得',forms:'永遠用複數,動詞用複數(The proceeds are…);重音在前 PRO-ceeds,動詞 proceed 重音在後',
+   core:'永遠用複數,動詞也用複數(The proceeds are…);重音在前 PRO-ceeds,動詞 proceed 重音在後。賣東西、辦活動之後「進來的錢」,常見於義賣、慈善活動:the proceeds from / of… = …的收益。',
+   pats:['the proceeds from the sale 銷售所得','All proceeds will go to… 所有收益將捐給…','donate the proceeds to… 把收益捐給…','a share of the proceeds 收益的一部分'],
+   ex:[['All [[proceeds]] from the concert will go to children in need.','這場音樂會的所有收益都將捐給需要幫助的孩子。'],['The students donated the [[proceeds]] of their bake sale to an animal shelter.','學生們把烘焙義賣的收益捐給動物收容所。']]}},
   {w:'process',pos:'n. / vt.',zh:'過程、流程;處理、加工',forms:'n. process(可數);vt. process – processed;n. procession(隊伍)',
    core:'名詞指「一連串步驟的過程」(a process);動詞是「處理資料、申請」或「加工食物」。',
    pats:['a long process 漫長的過程','in the process of V-ing 在…的過程中','process data / information 處理資料/資訊','process an application 處理申請','processed food 加工食品'],
@@ -389,11 +393,7 @@ const CF=[
   {w:'progress',pos:'n. / vi.',zh:'進步、進展;前進',forms:'n. progress(不可數);vi. progress – progressed;adj. progressive',
    core:'名詞不可數,不加 a、不加 s:make progress。in progress = 進行中。動詞(重音在後)= 進展、進步。',
    pats:['make (great) progress in… 在…方面(大有)進步','in progress 進行中','the progress of technology 科技的進步','as time progressed 隨著時間推移'],
-   ex:[['Amy has made great [[progress]] in her English this year.','艾咪今年英文大有進步。'],['The meeting is still in [[progress]].','會議還在進行中。']]},
-  {w:'proceeds',pos:'n.(複數)',zh:'收益、所得',forms:'永遠用複數,動詞用複數(The proceeds are…);重音在前 PRO-ceeds,動詞 proceed 重音在後',
-   core:'賣東西、辦活動之後「進來的錢」,常見於義賣、慈善活動:the proceeds from / of… = …的收益。和動詞 proceed(繼續進行)拼字幾乎一樣,只差字尾 s,詞性和重音都不同。',
-   pats:['the proceeds from the sale 銷售所得','All proceeds will go to… 所有收益將捐給…','donate the proceeds to… 把收益捐給…','a share of the proceeds 收益的一部分'],
-   ex:[['All [[proceeds]] from the concert will go to children in need.','這場音樂會的所有收益都將捐給需要幫助的孩子。'],['The students donated the [[proceeds]] of their bake sale to an animal shelter.','學生們把烘焙義賣的收益捐給動物收容所。']]}
+   ex:[['Amy has made great [[progress]] in her English this year.','艾咪今年英文大有進步。'],['The meeting is still in [[progress]].','會議還在進行中。']]}
  ],
  traps:[
   ['He has made a great progress in math.','He has made great [[progress]] in math.','progress 不可數,不加 a、不加 s。'],
@@ -1046,7 +1046,7 @@ const cfG=()=>CF.find(g=>g.id===cfView);
 function showCf(){pr=null;pracBar();nav('cf');$('#reader').style.display='none';$('#lib').style.display='none';$('#demo').style.display='none';$('#topReader').style.display='none';$('#cf').style.display='block';renderCf();$('#cf').scrollTop=0}
 function cfList(){
   const box=document.getElementById('cfgrid');if(!box)return;const q=cfFind.trim().toLowerCase();
-  const list=CF.filter(x=>(cfType==='全部'||x.type===cfType)&&(!q||x.name.toLowerCase().includes(q)||x.words.some(w=>w.zh.includes(q))));
+  const list=CF.filter(x=>(cfType==='全部'||x.type===cfType)&&(!q||x.name.toLowerCase().includes(q)||x.words.some(w=>w.zh.includes(q)||(w.sub&&(w.sub.w.includes(q)||w.sub.zh.includes(q))))));
   box.innerHTML=list.length?list.map(x=>`<button class="cfcard" onclick="cfGo('${x.id}')"><span class="cft ${x.type==='拼字相近'?'sp':'mn'}">${x.type}</span><span class="cfn">${x.words.map(w=>esc(w.w)).join('<i> / </i>')}</span><span class="cfz">${x.words.map(w=>esc(w.zh.replace(/[((].*?[))]/g,'').split(/[、;,]/)[0])).join(' / ')}</span></button>`).join(''):'<div class="emptybox">沒有符合的字組。</div>';
 }
 function cfGo(id){cfView=id;cfTab='bd';cfQ={};cz={};cfOpen.clear();cfAllAns=false;renderCf();$('#cf').scrollTop=0}
@@ -1056,7 +1056,7 @@ function renderCf(){
   const el=$('#cf'),g=cfG();
   if(!g){
     const types=['全部','拼字相近','語意相近'],q=cfFind.trim().toLowerCase();
-    const list=CF.filter(x=>(cfType==='全部'||x.type===cfType)&&(!q||x.name.toLowerCase().includes(q)||x.words.some(w=>w.zh.includes(q))));
+    const list=CF.filter(x=>(cfType==='全部'||x.type===cfType)&&(!q||x.name.toLowerCase().includes(q)||x.words.some(w=>w.zh.includes(q)||(w.sub&&(w.sub.w.includes(q)||w.sub.zh.includes(q))))));
     el.innerHTML=`<div class="dintro cfintro"><h2>易混淆字:拼字或意思很像的字,放在一起分清楚</h2><p>每一組先看<b>拆解</b>,再做<b>選擇題</b>,最後練<b>中翻英</b>。</p></div>
     <div class="dbar cfbar">${types.map(t=>`<button class="chip ${t===cfType?'on':''}" onclick="cfType='${t}';renderCf()">${t}(${t==='全部'?CF.length:CF.filter(x=>x.type===t).length})</button>`).join('')}<span class="sp"></span><input id="cffind" class="cffind" placeholder="搜尋單字或中文" value="${esc(cfFind)}" oninput="cfFind=this.value;cfList()"></div>
     <div class="cfgrid" id="cfgrid"></div>`;
@@ -1079,7 +1079,7 @@ function cfBd(g){
   <div class="dsub">對照表</div><div class="cftbl"><table class="dtbl"><tr><th>單字</th><th>詞性</th><th>中文</th><th>詞形</th><th>用法重點</th></tr>${g.words.map(w=>`<tr><td><b class="cfw">${esc(w.w)}</b></td><td>${esc(w.pos)}</td><td>${esc(w.zh)}</td><td class="nw">${esc(w.forms)}</td><td>${esc(w.core)}</td></tr>`).join('')}</table></div></section>
   <div class="cfwords">${g.words.map(w=>`<section class="cfword"><div class="cfwh"><span class="npill">${esc(w.w)}</span><span class="cfpos">${esc(w.pos)} ${esc(w.zh)}</span></div>
     <div class="dsub">常見搭配</div><div class="cfpats">${w.pats.map(p=>`<span>${esc(p)}</span>`).join('')}</div>
-    <div class="dsub">例句</div>${w.ex.map(([e,z])=>`<div class="cfex"><div>${cfHi(e)}</div><div class="zh">${esc(z)}</div></div>`).join('')}</section>`).join('')}</div>
+    <div class="dsub">例句</div>${w.ex.map(([e,z])=>`<div class="cfex"><div>${cfHi(e)}</div><div class="zh">${esc(z)}</div></div>`).join('')}${w.sub?cfSub(w.sub):''}</section>`).join('')}</div>
   <section class="rcard"><h2>常見錯誤</h2>${g.traps.map(([x,o,why])=>`<div class="cftrap"><div class="bad">✗ ${esc(x)}</div><div class="ok">✓ ${cfHi(o)}</div><div class="why">${esc(why)}</div></div>`).join('')}</section>`;
   return h}
 function cfMcq(g){
@@ -1112,3 +1112,7 @@ function czKeep(){const y=$('#cf').scrollTop;renderCf();$('#cf').scrollTop=y}
 function czPick(i,o){if(cz[i]!==undefined)return;cz[i]=o;czKeep()}
 function czScore(){const e=document.getElementById('czscore'),g=cfG();if(!e||!g||!g.cloze)return;const n=Object.keys(cz).length,ok=Object.entries(cz).filter(([i,o])=>g.cloze.qs[i].a===o).length;e.textContent=n?`答對 ${ok} / 已作答 ${n}(共 ${g.cloze.qs.length} 格)`:`共 ${g.cloze.qs.length} 格`}
 function czReset(){cz={};delete czOrd[cfView];renderCf();$('#cf').scrollTop=0}
+function cfSub(u){return `<div class="cfsub"><div class="cfwh"><span class="cfsubt">延伸</span><span class="npill">${esc(u.w)}</span><span class="cfpos">${esc(u.pos)} ${esc(u.zh)}</span></div>
+  <p class="cfsubc">${esc(u.core)}</p>
+  <div class="dsub">常見搭配</div><div class="cfpats">${u.pats.map(p=>`<span>${esc(p)}</span>`).join('')}</div>
+  <div class="dsub">例句</div>${u.ex.map(([e,z])=>`<div class="cfex"><div>${cfHi(e)}</div><div class="zh">${esc(z)}</div></div>`).join('')}</div>`}
