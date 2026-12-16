@@ -906,10 +906,10 @@ const CF=[
     keys:[['減掉幾公斤','shed a few kilograms'],['戒掉…的習慣','give up / break the habit of V-ing'],['宵夜','late-night snacks']]}
   ]}
  ]},
-{id:'cfx2',name:'valid / reliable / liable / viable / feasible / credible',type:'拼字相近',
- note:'都是 -able / -ible 結尾的形容詞,拼字或意思很像。valid = 有效的、站得住腳的;reliable = 可靠的、可以依靠;liable = 要負(法律)責任、容易…;viable = 行得通、能長久維持;feasible = 做得到、可執行;credible = 說法讓人相信、可信的。',
- tip:'reliable = rely + able,可以依靠;拿掉 re- 變 liable,要負責;viable 的 vi- = life,活得下去;feasible 做得到;credible 的 cred- = believe,讓人相信;valid 有效',
- quick:[['證件、票券、理由「有效、成立」','valid'],['人、機器、資料來源「可靠、靠得住」','reliable'],['要負責(be liable for…);容易…(be liable to V)','liable'],['方案能長久運作、存活(viable alternative)','viable'],['計畫在執行上做得到(It is feasible to V)','feasible'],['說法、證人、證據「讓人相信」','credible']],
+{id:'cfx2',name:'valid / reliable / liable / viable / feasible / credible / eligible / vital',type:'拼字相近',
+ note:'都是 -able / -ible 結尾的形容詞,拼字或意思很像。valid = 有效的、站得住腳的;reliable = 可靠的、可以依靠;liable = 要負(法律)責任、容易…;viable = 行得通、能長久維持;feasible = 做得到、可執行;credible = 說法讓人相信、可信的;eligible = (人)有資格的、符合條件;vital = 極重要的、不可或缺(和 viable 同字根 vi-)。',
+ tip:'reliable = rely + able,可以依靠;拿掉 re- 變 liable,要負責;viable 的 vi- = life,活得下去;feasible 做得到;credible 的 cred- = believe,讓人相信;valid 有效;eligible 有資格;vital 也有 vi-,攸關生命 → 極重要',
+ quick:[['證件、票券、理由「有效、成立」','valid'],['人、機器、資料來源「可靠、靠得住」','reliable'],['要負責(be liable for…);容易…(be liable to V)','liable'],['方案能長久運作、存活(viable alternative)','viable'],['計畫在執行上做得到(It is feasible to V)','feasible'],['說法、證人、證據「讓人相信」','credible'],['人符合資格、條件(be eligible for… / to V)','eligible'],['極重要、不可或缺(play a vital role)','vital']],
  words:[
   {w:'valid',pos:'adj.',zh:'有效的、合理的、站得住腳的',forms:'n. validity;v. validate;反義 invalid',
    core:'依照規定或邏輯「成立」:證件、票券在期限內有效;理由、論點合理。',
@@ -934,14 +934,24 @@ const CF=[
   {w:'credible',pos:'adj.',zh:'可信的、讓人相信的',forms:'n. credibility;反義 incredible(難以置信的;很驚人)',
    core:'cred- = believe(credit 也是這個字根):說法、證據、證人、消息「讓人願意相信」。reliable 強調長期表現穩定可依靠;credible 強調「聽起來可信」。',
    pats:['a credible witness 可信的證人','credible evidence 可信的證據','a credible explanation 可信的解釋','lose credibility 失去公信力'],
-   ex:[['Her explanation sounded [[credible]], so the teacher believed her.','她的解釋聽起來可信,所以老師相信了她。'],['There is no [[credible]] evidence that the drink can cure colds.','沒有可信的證據顯示這種飲料能治好感冒。']]}
+   ex:[['Her explanation sounded [[credible]], so the teacher believed her.','她的解釋聽起來可信,所以老師相信了她。'],['There is no [[credible]] evidence that the drink can cure colds.','沒有可信的證據顯示這種飲料能治好感冒。']]},
+  {w:'eligible',pos:'adj.',zh:'有資格的、符合條件的',forms:'n. eligibility;反義 ineligible',
+   core:'主詞通常是「人」:符合規定的條件,所以有資格做某事或得到某物。be eligible for + N;be eligible to V。證件、票券「有效」要用 valid,不能用 eligible。',
+   pats:['be eligible for a scholarship 有資格申請獎學金','be eligible to vote 有投票資格','be eligible to apply 有資格申請','meet the eligibility requirements 符合資格條件'],
+   ex:[['Students with good grades are [[eligible]] for the scholarship.','成績好的學生有資格申請這份獎學金。'],['You must be at least 16 to be [[eligible]] to enter the contest.','你必須年滿 16 歲才有資格參加這項比賽。']]},
+  {w:'vital',pos:'adj.',zh:'極重要的、不可或缺的;維持生命所必需的',forms:'n. vitality(活力)',
+   core:'vi- = life,和 viable、vitamin 同字根:重要到「攸關生死」→ 極重要、不可或缺。比 important 更強。viable 則是「行得通」。',
+   pats:['play a vital role in… 在…扮演極重要的角色','be vital to / for… 對…極重要','It is vital to V / that… …是極重要的','vital organs 重要器官'],
+   ex:[['Water is [[vital]] to all living things.','水對所有生物都極為重要。'],['Parents play a [[vital]] role in their children\'s education.','父母在孩子的教育中扮演極重要的角色。']]}
  ],
  traps:[
   ['You can count on him. He is very liable.','You can count on him. He is very [[reliable]].','可以依靠 → reliable(rely + able);liable 是「要負責、容易…」。'],
   ['Who is reliable for the damage?','Who is [[liable]] for the damage?','對損害負責 → be liable for…。'],
   ['This coupon is viable until the end of May.','This coupon is [[valid]] until the end of May.','票券、證件「有效」→ valid。'],
   ['The plan is valid, but we don\'t have enough money to carry it out.','The plan sounds good, but it is not [[feasible]] without enough money.','說「做不做得到」→ feasible;valid 是合理、有效。'],
-  ['Her story was incredible, so the police believed her.','Her story was [[credible]], so the police believed her.','incredible 是「難以置信」;讓人相信 → credible。']
+  ['Her story was incredible, so the police believed her.','Her story was [[credible]], so the police believed her.','incredible 是「難以置信」;讓人相信 → credible。'],
+  ['Only students over 16 are valid for the contest.','Only students over 16 are [[eligible]] for the contest.','「人」有資格 → eligible;valid 用在證件、票券、理由。'],
+  ['Sleep plays a viable role in learning.','Sleep plays a [[vital]] role in learning.','扮演極重要的角色 → play a vital role;viable 是行得通、能長久維持。']
  ],
  mcq:[
   {q:'Your passport must be ___ for at least six months when you enter the country.',a:'valid',o:['viable','valid','liable','credible'],zh:'入境時,你的護照必須還有至少六個月的效期。',why:'證件「有效」→ valid。',add:1},
@@ -955,7 +965,11 @@ const CF=[
   {q:'My grandfather\'s old car has never broken down. It is very ___.',a:'reliable',o:['credible','valid','reliable','liable'],zh:'我爺爺的舊車從來沒拋錨過,非常可靠。',why:'機器表現穩定、靠得住 → reliable。',add:1},
   {q:'Many people now see electric scooters as a ___ alternative to gas-powered ones.',a:'viable',o:['liable','valid','credible','viable'],zh:'現在許多人認為電動機車是取代燃油機車的可行選擇。',why:'可行的替代方案 → a viable alternative to…。',add:1},
   {q:'Before building the new airport, the government carried out a ___ study.',a:'feasibility',o:['reliability','feasibility','liability','credibility'],zh:'興建新機場之前,政府做了可行性研究。',why:'可行性研究 → a feasibility study(feasible 的名詞)。',add:1},
-  {q:'After the scandal, the politician lost much of his ___.',a:'credibility',o:['credibility','validity','viability','liability'],zh:'醜聞爆發後,那位政治人物失去了大半的公信力。',why:'失去公信力 → lose credibility(credible 的名詞)。',add:1}
+  {q:'After the scandal, the politician lost much of his ___.',a:'credibility',o:['credibility','validity','viability','liability'],zh:'醜聞爆發後,那位政治人物失去了大半的公信力。',why:'失去公信力 → lose credibility(credible 的名詞)。',add:1},
+  {q:'Only students with an average score above 85 are ___ for the scholarship.',a:'eligible',o:['valid','eligible','liable','viable'],zh:'只有平均分數超過 85 分的學生有資格申請這份獎學金。',why:'「人」符合條件、有資格 → be eligible for…;valid 用在證件、票券。',add:1},
+  {q:'Regular exercise is ___ to good health.',a:'vital',o:['viable','valid','vital','feasible'],zh:'規律運動對健康極為重要。',why:'極重要的 → be vital to…;viable 是行得通。',add:1},
+  {q:'Teachers play a ___ role in helping students develop good reading habits.',a:'vital',o:['liable','vital','credible','eligible'],zh:'老師在幫助學生養成良好閱讀習慣上扮演極重要的角色。',why:'扮演極重要的角色 → play a vital role in…。',add:1},
+  {q:'You need to be a member for at least one year to be ___ to vote in the club election.',a:'eligible',o:['eligible','reliable','feasible','valid'],zh:'你必須入會至少一年,才有資格在社團選舉中投票。',why:'有資格做某事 → be eligible to V。',add:1}
  ],
  tr:[
   {topic:'資訊與判斷',items:[
@@ -984,6 +998,17 @@ const CF=[
    {zh:'長時間使用手機的青少年比較容易出現睡眠問題。',
     en:['Teenagers who use their phones for long hours are more [[liable]] to have sleep problems.','Teens who spend a lot of time on their phones are more [[liable]] to suffer from sleep problems.'],
     keys:[['容易…','be liable to V'],['長時間使用','use… for long hours / spend a lot of time on…'],['睡眠問題','sleep problems']]}
+  ]},
+  {topic:'資格與角色',items:[
+   {zh:'只有年滿十八歲的學生才有資格參加這項比賽。',
+    en:['Only students aged 18 or above are [[eligible]] for the competition.','Only students who are at least eighteen years old are [[eligible]] to take part in the contest.'],
+    keys:[['有資格…','be eligible for + N / be eligible to V'],['年滿十八歲','aged 18 or above / at least 18 years old'],['參加','take part in / participate in']]},
+   {zh:'充足的睡眠對青少年的身心健康極為重要。',
+    en:['Getting enough sleep is [[vital]] to teenagers\' physical and mental health.','It is [[vital]] for teenagers to get enough sleep for their physical and mental well-being.'],
+    keys:[['極為重要','be vital to… / It is vital for sb to V'],['身心健康','physical and mental health / well-being']]},
+   {zh:'家長在培養孩子閱讀習慣上扮演極重要的角色。',
+    en:['Parents play a [[vital]] role in helping their children develop reading habits.','Parents are [[vital]] in helping their kids form the habit of reading.'],
+    keys:[['扮演極重要的角色','play a vital role in V-ing'],['培養習慣','develop / form a habit']]}
   ]}
  ]}
 
