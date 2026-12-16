@@ -906,10 +906,10 @@ const CF=[
     keys:[['減掉幾公斤','shed a few kilograms'],['戒掉…的習慣','give up / break the habit of V-ing'],['宵夜','late-night snacks']]}
   ]}
  ]},
-{id:'cfx2',name:'valid / reliable / liable / viable / feasible / credible / eligible / vital',type:'拼字相近',
- note:'都是 -able / -ible 結尾的形容詞,拼字或意思很像。valid = 有效的、站得住腳的;reliable = 可靠的、可以依靠;liable = 要負(法律)責任、容易…;viable = 行得通、能長久維持;feasible = 做得到、可執行;credible = 說法讓人相信、可信的;eligible = (人)有資格的、符合條件;vital = 極重要的、不可或缺(和 viable 同字根 vi-)。',
- tip:'reliable = rely + able,可以依靠;拿掉 re- 變 liable,要負責;viable 的 vi- = life,活得下去;feasible 做得到;credible 的 cred- = believe,讓人相信;valid 有效;eligible 有資格;vital 也有 vi-,攸關生命 → 極重要',
- quick:[['證件、票券、理由「有效、成立」','valid'],['人、機器、資料來源「可靠、靠得住」','reliable'],['要負責(be liable for…);容易…(be liable to V)','liable'],['方案能長久運作、存活(viable alternative)','viable'],['計畫在執行上做得到(It is feasible to V)','feasible'],['說法、證人、證據「讓人相信」','credible'],['人符合資格、條件(be eligible for… / to V)','eligible'],['極重要、不可或缺(play a vital role)','vital']],
+{id:'cfx2',name:'valid / reliable / liable / viable / feasible / eligible / vital',type:'拼字相近',
+ note:'都是拼字或意思很像的形容詞。valid = 有效的、站得住腳的;reliable = 可靠的、可以依靠;liable = 要負(法律)責任、容易…;viable = 行得通、能長久維持;feasible = 做得到、可執行;eligible = (人)有資格的、符合條件;vital = 極重要的、不可或缺(和 viable 同字根 vi-)。',
+ tip:'reliable = rely + able,可以依靠;拿掉 re- 變 liable,要負責;viable 的 vi- = life,活得下去;feasible 做得到;valid 有效;eligible 有資格;vital 也有 vi-,攸關生命 → 極重要',
+ quick:[['證件、票券、理由「有效、成立」','valid'],['人、機器、資料來源「可靠、靠得住」','reliable'],['要負責(be liable for…);容易…(be liable to V)','liable'],['方案能長久運作、存活(viable alternative)','viable'],['計畫在執行上做得到(It is feasible to V)','feasible'],['人符合資格、條件(be eligible for… / to V)','eligible'],['極重要、不可或缺(play a vital role)','vital']],
  words:[
   {w:'valid',pos:'adj.',zh:'有效的、合理的、站得住腳的',forms:'n. validity;v. validate;反義 invalid',
    core:'依照規定或邏輯「成立」:證件、票券在期限內有效;理由、論點合理。',
@@ -931,10 +931,6 @@ const CF=[
    core:'重點在「執行面做不做得到」(時間、技術、預算夠不夠)。常用 It is feasible to V。viable 則偏重「做了之後能不能長久運作」。',
    pats:['a feasible plan 可行的計畫','It is (not) feasible to V …是(不)可行的','technically feasible 技術上可行','a feasibility study 可行性研究'],
    ex:[['Is it [[feasible]] to finish the project in two weeks?','兩週內完成這個專案做得到嗎?'],['The plan is not [[feasible]] with such a small budget.','預算這麼少,這個計畫不可行。']]},
-  {w:'credible',pos:'adj.',zh:'可信的、讓人相信的',forms:'n. credibility;反義 incredible(難以置信的;很驚人)',
-   core:'cred- = believe(credit 也是這個字根):說法、證據、證人、消息「讓人願意相信」。reliable 強調長期表現穩定可依靠;credible 強調「聽起來可信」。',
-   pats:['a credible witness 可信的證人','credible evidence 可信的證據','a credible explanation 可信的解釋','lose credibility 失去公信力'],
-   ex:[['Her explanation sounded [[credible]], so the teacher believed her.','她的解釋聽起來可信,所以老師相信了她。'],['There is no [[credible]] evidence that the drink can cure colds.','沒有可信的證據顯示這種飲料能治好感冒。']]},
   {w:'eligible',pos:'adj.',zh:'有資格的、符合條件的',forms:'n. eligibility;反義 ineligible',
    core:'主詞通常是「人」:符合規定的條件,所以有資格做某事或得到某物。be eligible for + N;be eligible to V。證件、票券「有效」要用 valid,不能用 eligible。',
    pats:['be eligible for a scholarship 有資格申請獎學金','be eligible to vote 有投票資格','be eligible to apply 有資格申請','meet the eligibility requirements 符合資格條件'],
@@ -949,26 +945,23 @@ const CF=[
   ['Who is reliable for the damage?','Who is [[liable]] for the damage?','對損害負責 → be liable for…。'],
   ['This coupon is viable until the end of May.','This coupon is [[valid]] until the end of May.','票券、證件「有效」→ valid。'],
   ['The plan is valid, but we don\'t have enough money to carry it out.','The plan sounds good, but it is not [[feasible]] without enough money.','說「做不做得到」→ feasible;valid 是合理、有效。'],
-  ['Her story was incredible, so the police believed her.','Her story was [[credible]], so the police believed her.','incredible 是「難以置信」;讓人相信 → credible。'],
   ['Only students over 16 are valid for the contest.','Only students over 16 are [[eligible]] for the contest.','「人」有資格 → eligible;valid 用在證件、票券、理由。'],
   ['Sleep plays a viable role in learning.','Sleep plays a [[vital]] role in learning.','扮演極重要的角色 → play a vital role;viable 是行得通、能長久維持。']
  ],
  mcq:[
-  {q:'Your passport must be ___ for at least six months when you enter the country.',a:'valid',o:['viable','valid','liable','credible'],zh:'入境時,你的護照必須還有至少六個月的效期。',why:'證件「有效」→ valid。',add:1},
+  {q:'Your passport must be ___ for at least six months when you enter the country.',a:'valid',o:['viable','valid','liable','eligible'],zh:'入境時,你的護照必須還有至少六個月的效期。',why:'證件「有效」→ valid;eligible 的主詞是人。',add:1},
   {q:'Online forums are not always a ___ source of medical information.',a:'reliable',o:['liable','feasible','reliable','valid'],zh:'網路論壇不一定是可靠的醫療資訊來源。',why:'可靠的消息來源 → a reliable source。',add:1},
-  {q:'If you break the window, you will be ___ for the cost of repairs.',a:'liable',o:['reliable','liable','viable','credible'],zh:'如果你打破窗戶,你就要負擔修理的費用。',why:'對…負責 → be liable for…。',add:1},
-  {q:'After the rent doubled, the small bookstore was no longer economically ___.',a:'viable',o:['viable','credible','liable','reliable'],zh:'租金漲了一倍後,那家小書店在經濟上已經撐不下去了。',why:'生意能不能長久維持 → economically viable。',add:1},
-  {q:'With only three workers, it is not ___ to finish the job in one week.',a:'feasible',o:['credible','liable','feasible','valid'],zh:'只有三個工人,要在一週內完成這份工作是做不到的。',why:'執行上做不做得到 → It is (not) feasible to V。',add:1},
-  {q:'The witness changed his story three times, so the jury did not find him ___.',a:'credible',o:['liable','viable','feasible','credible'],zh:'證人改了三次說法,所以陪審團認為他不可信。',why:'證人、說法讓人相信 → credible。',add:1},
+  {q:'If you break the window, you will be ___ for the cost of repairs.',a:'liable',o:['reliable','liable','viable','feasible'],zh:'如果你打破窗戶,你就要負擔修理的費用。',why:'對…負責 → be liable for…。',add:1},
+  {q:'After the rent doubled, the small bookstore was no longer economically ___.',a:'viable',o:['viable','eligible','liable','reliable'],zh:'租金漲了一倍後,那家小書店在經濟上已經撐不下去了。',why:'生意能不能長久維持 → economically viable。',add:1},
+  {q:'With only three workers, it is not ___ to finish the job in one week.',a:'feasible',o:['eligible','liable','feasible','valid'],zh:'只有三個工人,要在一週內完成這份工作是做不到的。',why:'執行上做不做得到 → It is (not) feasible to V。',add:1},
   {q:'Students who stay up late are ___ to fall asleep in class.',a:'liable',o:['liable','reliable','valid','viable'],zh:'熬夜的學生容易在課堂上睡著。',why:'容易…(多半是不好的事)→ be liable to V。',add:1},
   {q:'You have made a ___ point; we should think about the cost first.',a:'valid',o:['feasible','valid','liable','viable'],zh:'你說得有道理,我們應該先考慮成本。',why:'有道理的論點 → a valid point。',add:1},
-  {q:'My grandfather\'s old car has never broken down. It is very ___.',a:'reliable',o:['credible','valid','reliable','liable'],zh:'我爺爺的舊車從來沒拋錨過,非常可靠。',why:'機器表現穩定、靠得住 → reliable。',add:1},
-  {q:'Many people now see electric scooters as a ___ alternative to gas-powered ones.',a:'viable',o:['liable','valid','credible','viable'],zh:'現在許多人認為電動機車是取代燃油機車的可行選擇。',why:'可行的替代方案 → a viable alternative to…。',add:1},
-  {q:'Before building the new airport, the government carried out a ___ study.',a:'feasibility',o:['reliability','feasibility','liability','credibility'],zh:'興建新機場之前,政府做了可行性研究。',why:'可行性研究 → a feasibility study(feasible 的名詞)。',add:1},
-  {q:'After the scandal, the politician lost much of his ___.',a:'credibility',o:['credibility','validity','viability','liability'],zh:'醜聞爆發後,那位政治人物失去了大半的公信力。',why:'失去公信力 → lose credibility(credible 的名詞)。',add:1},
+  {q:'My grandfather\'s old car has never broken down. It is very ___.',a:'reliable',o:['eligible','valid','reliable','liable'],zh:'我爺爺的舊車從來沒拋錨過,非常可靠。',why:'機器表現穩定、靠得住 → reliable。',add:1},
+  {q:'Many people now see electric scooters as a ___ alternative to gas-powered ones.',a:'viable',o:['liable','valid','eligible','viable'],zh:'現在許多人認為電動機車是取代燃油機車的可行選擇。',why:'可行的替代方案 → a viable alternative to…。',add:1},
+  {q:'Before building the new airport, the government carried out a ___ study.',a:'feasibility',o:['reliability','feasibility','liability','validity'],zh:'興建新機場之前,政府做了可行性研究。',why:'可行性研究 → a feasibility study(feasible 的名詞)。',add:1},
   {q:'Only students with an average score above 85 are ___ for the scholarship.',a:'eligible',o:['valid','eligible','liable','viable'],zh:'只有平均分數超過 85 分的學生有資格申請這份獎學金。',why:'「人」符合條件、有資格 → be eligible for…;valid 用在證件、票券。',add:1},
   {q:'Regular exercise is ___ to good health.',a:'vital',o:['viable','valid','vital','feasible'],zh:'規律運動對健康極為重要。',why:'極重要的 → be vital to…;viable 是行得通。',add:1},
-  {q:'Teachers play a ___ role in helping students develop good reading habits.',a:'vital',o:['liable','vital','credible','eligible'],zh:'老師在幫助學生養成良好閱讀習慣上扮演極重要的角色。',why:'扮演極重要的角色 → play a vital role in…。',add:1},
+  {q:'Teachers play a ___ role in helping students develop good reading habits.',a:'vital',o:['liable','vital','reliable','eligible'],zh:'老師在幫助學生養成良好閱讀習慣上扮演極重要的角色。',why:'扮演極重要的角色 → play a vital role in…。',add:1},
   {q:'You need to be a member for at least one year to be ___ to vote in the club election.',a:'eligible',o:['eligible','reliable','feasible','valid'],zh:'你必須入會至少一年,才有資格在社團選舉中投票。',why:'有資格做某事 → be eligible to V。',add:1}
  ],
  tr:[
@@ -976,9 +969,9 @@ const CF=[
    {zh:'在網路上找資料時,我們應該先判斷消息來源是否可靠。',
     en:['When searching for information online, we should first judge whether the source is [[reliable]].','When looking for information on the Internet, we need to decide if the sources are [[reliable]] first.'],
     keys:[['判斷是否…','judge / decide whether…'],['消息來源','source'],['可靠的','reliable']]},
-   {zh:'他的說法聽起來不太可信,因為他提不出任何證據。',
-    en:['His claim does not sound very [[credible]] because he cannot provide any evidence.','What he said hardly seems [[credible]], since he is unable to offer any proof.'],
-    keys:[['可信的','credible'],['提出證據','provide / offer evidence']]}
+   {zh:'他的論點雖然有道理,但還需要更多數據來支持。',
+    en:['Although his argument is [[valid]], it still needs more data to support it.','His point is [[valid]], but it has to be backed up by more data.'],
+    keys:[['有道理的(論點)','a valid argument / point'],['用…來支持','be supported / backed up by…']]}
   ]},
   {topic:'計畫與可行性',items:[
    {zh:'這個計畫雖然聽起來很吸引人,但在有限的預算下恐怕不可行。',
@@ -1010,11 +1003,31 @@ const CF=[
     en:['Parents play a [[vital]] role in helping their children develop reading habits.','Parents are [[vital]] in helping their kids form the habit of reading.'],
     keys:[['扮演極重要的角色','play a vital role in V-ing'],['培養習慣','develop / form a habit']]}
   ]}
- ]}
+ ],
+ cloze:{title:'Can a Small Town Go Car-Free on Weekends?',
+  p:['Last spring, the town of Riverton announced a bold idea: closing its main street to cars every weekend. Supporters argued that the plan was not only {1} but long overdue. The street is only one kilometer long, and the town already has a {2} bus service that runs every ten minutes.',
+   'Shop owners, however, raised a {3} concern. If customers could no longer park in front of their stores, would their businesses remain {4}? To find out, the town council hired a team of researchers with no ties to either side. Based on data from fifty similar towns, their report found that sales in car-free zones usually dropped in the first few months but recovered within a year, as more people came to walk, shop, and eat outdoors.',
+   'The council also addressed safety. Under the new rules, cyclists who hit a pedestrian will be held {5} for any injuries they cause. Meanwhile, shops along the street will be {6} for a one-time grant to set up outdoor seating.',
+   'The trial began in May. So far, the results look promising, but the mayor insists that public support is {7}. "A plan like this only works if people actually use the space," she said. "The street belongs to everyone, and so does its future."'],
+  zh:['去年春天,河頓鎮宣布了一個大膽的構想:每個週末封閉主要街道,禁止汽車通行。支持者認為這個計畫不但做得到,而且早就該實施了。這條街只有一公里長,而且鎮上已經有每十分鐘一班、很可靠的公車。',
+   '然而,商家提出了一個合理的擔憂:如果顧客不能再把車停在店門口,他們的生意還撐得下去嗎?為了找出答案,鎮議會聘請了一組與雙方都沒有關係的研究人員。根據五十個類似城鎮的數據,他們的報告發現,無車區的營業額通常在頭幾個月下滑,但一年內就會回升,因為有更多人來散步、購物、在戶外用餐。',
+   '議會也處理了安全問題。根據新規定,撞到行人的自行車騎士必須為自己造成的任何傷害負責。同時,街上的商家有資格申請一筆一次性的補助,用來設置戶外座位。',
+   '試行從五月開始。到目前為止結果看起來很樂觀,但鎮長堅持,民眾的支持極為重要。她說:「這樣的計畫要成功,大家就得真的來使用這個空間。這條街屬於每一個人,它的未來也是。」'],
+  qs:[
+   {a:'feasible',o:['reliable','liable','feasible','eligible'],why:'計畫在執行上「做得到」→ feasible。'},
+   {a:'reliable',o:['eligible','liable','reliable','valid'],why:'每十分鐘一班,穩定靠得住的公車 → a reliable bus service。'},
+   {a:'valid',o:['viable','valid','liable','eligible'],why:'站得住腳、合理的擔憂 → a valid concern。'},
+   {a:'viable',o:['valid','liable','viable','eligible'],why:'生意能不能撐下去、長久維持 → remain viable。'},
+   {a:'liable',o:['reliable','eligible','liable','valid'],why:'被認定要負(法律)責任 → be held liable for…。'},
+   {a:'eligible',o:['liable','viable','eligible','reliable'],why:'有資格申請補助 → be eligible for a grant;liable for 是「要負責」,意思不對。'},
+   {a:'vital',o:['viable','vital','eligible','liable'],why:'民眾的支持「極為重要」→ vital。'}
+  ]}
+}
 
 ];
 
 /* ============ render ============ */
+let cz={},czOrd={},czZh=false;
 let cfType='全部',cfFind='',cfView=null,cfTab='bd',cfZh=true,cfAllAns=false,cfOpen=new Set(),cfQ={},cfOrd={};
 const cfHi=s=>esc(s).replace(/\[\[(.+?)\]\]/g,'<mark class="cfm">$1</mark>');
 const cfG=()=>CF.find(g=>g.id===cfView);
@@ -1024,7 +1037,7 @@ function cfList(){
   const list=CF.filter(x=>(cfType==='全部'||x.type===cfType)&&(!q||x.name.toLowerCase().includes(q)||x.words.some(w=>w.zh.includes(q))));
   box.innerHTML=list.length?list.map(x=>`<button class="cfcard" onclick="cfGo('${x.id}')"><span class="cft ${x.type==='拼字相近'?'sp':'mn'}">${x.type}</span><span class="cfn">${x.words.map(w=>esc(w.w)).join('<i> / </i>')}</span><span class="cfz">${x.words.map(w=>esc(w.zh.replace(/[((].*?[))]/g,'').split(/[、;,]/)[0])).join(' / ')}</span></button>`).join(''):'<div class="emptybox">沒有符合的字組。</div>';
 }
-function cfGo(id){cfView=id;cfTab='bd';cfQ={};cfOpen.clear();cfAllAns=false;renderCf();$('#cf').scrollTop=0}
+function cfGo(id){cfView=id;cfTab='bd';cfQ={};cz={};cfOpen.clear();cfAllAns=false;renderCf();$('#cf').scrollTop=0}
 function cfSetTab(t){cfTab=t;renderCf();$('#cf').scrollTop=0}
 function cfShuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function renderCf(){
@@ -1039,13 +1052,14 @@ function renderCf(){
   const i=CF.indexOf(g),pv=CF[i-1],nx=CF[i+1];
   let h=`<div class="rback"><button class="btn" onclick="cfGo(null)">← 回到總覽</button></div>
   <div class="cfhead"><h2>${esc(g.name)}</h2><span class="rdir ${g.type==='拼字相近'?'flip':''}">${g.type}</span></div>
-  <div class="dbar">${[['bd','① 拆解'],['mcq','② 選擇題'],['tr','③ 中翻英']].map(([k,n])=>`<button class="chip ${k===cfTab?'on':''}" onclick="cfSetTab('${k}')">${n}</button>`).join('')}<span class="sp"></span>${
+  <div class="dbar">${[['bd','① 拆解'],['mcq','② 選擇題'],['tr','③ 中翻英']].concat(g.cloze?[['cz','④ 克漏字']]:[]).map(([k,n])=>`<button class="chip ${k===cfTab?'on':''}" onclick="cfSetTab('${k}')">${n}</button>`).join('')}<span class="sp"></span>${
     cfTab==='bd'?`<button class="btn" onclick="cfZh=!cfZh;renderCf()">例句中文:${cfZh?'顯示':'隱藏'}</button>`:
     cfTab==='mcq'?`<span class="dscore" id="cfscore"></span><button class="btn" onclick="cfReset()">重做(選項重排)</button>`:
+    cfTab==='cz'?`<span class="dscore" id="czscore"></span><button class="btn" onclick="czZh=!czZh;czKeep()">全文中文:${czZh?'顯示':'隱藏'}</button><button class="btn" onclick="czReset()">重做(選項重排)</button>`:
     `<button class="btn" onclick="cfAll()">${cfAllAns?'全部隱藏答案':'全部顯示答案'}</button>`}</div>`;
-  h+=cfTab==='bd'?cfBd(g):cfTab==='mcq'?cfMcq(g):cfTr(g);
+  h+=cfTab==='bd'?cfBd(g):cfTab==='mcq'?cfMcq(g):cfTab==='cz'?cfCz(g):cfTr(g);
   h+=`<div class="rback two">${pv?`<button class="btn" onclick="cfGo('${pv.id}')">‹ ${esc(pv.name)}</button>`:'<span></span>'}<button class="btn" onclick="cfGo(null)">← 回到總覽</button>${nx?`<button class="btn" onclick="cfGo('${nx.id}')">${esc(nx.name)} ›</button>`:'<span></span>'}</div>`;
-  el.innerHTML=h;el.classList.toggle('nozh',!cfZh);cfScore();
+  el.innerHTML=h;el.classList.toggle('nozh',!cfZh);cfScore();czScore();
 }
 function cfBd(g){
   let h=`<section class="rcard"><div class="rmeta"><div><b>一句話分辨</b>${esc(g.note)}</div>${g.tip?`<div><b>口訣</b><span class="mn">${esc(g.tip)}</span></div>`:''}</div>
@@ -1075,3 +1089,14 @@ function cfTr(g){
 function cfFlip(k){if(cfAllAns){cfAllAns=false;cfOpen=cfAllKeys();cfOpen.delete(k)}else cfOpen.has(k)?cfOpen.delete(k):cfOpen.add(k);const y=$('#cf').scrollTop;renderCf();$('#cf').scrollTop=y}
 function cfAllKeys(){const g=cfG(),s=new Set();let n=0;g.tr.forEach((t,si)=>t.items.forEach(()=>{n++;s.add(`${si}-${n}`)}));return s}
 function cfAll(){cfAllAns=!cfAllAns;cfOpen.clear();const y=$('#cf').scrollTop;renderCf();$('#cf').scrollTop=y}
+function cfCz(g){
+  const c=g.cloze;if(!czOrd[g.id])czOrd[g.id]=c.qs.map(q=>cfShuf(q.o));
+  const fill=p=>esc(p).replace(/\{(\d+)\}/g,(m,n)=>{const q=c.qs[n-1],st=cz[n-1];return `<span class="cfblank czb ${st===undefined?'':st===q.a?'ok':'bad'}">(${n})${st!==undefined?' '+esc(q.a):''}</span>`});
+  return `<div class="czwrap"><section class="rcard czpass"><h2>${esc(c.title)}</h2>${c.p.map((p,i)=>`<p class="czp">${fill(p)}</p>${czZh?`<p class="czzh">${esc(c.zh[i])}</p>`:''}`).join('')}</section>
+  <section class="rcard drill czq"><p style="margin:0 0 6px;font-size:16px">選出最適合填入各空格的字。</p>${c.qs.map((q,i)=>{const st=cz[i],done=st!==undefined;
+    return `<div class="dq ${done?'done':''}"><div class="ds"><b>(${i+1})</b></div><div class="dopts">${czOrd[g.id][i].map(o=>`<button class="dopt cfo ${done&&o===q.a?'ok':''} ${done&&o===st&&o!==q.a?'bad':''}" onclick="czPick(${i},'${o}')">${esc(o)}</button>`).join('')}</div>
+    <div class="dwhy">${done?(st===q.a?'✓ 答對了。':'✗ 答案是 <b>'+esc(q.a)+'</b>。')+esc(q.why):''}</div></div>`}).join('')}</section></div>`}
+function czKeep(){const y=$('#cf').scrollTop;renderCf();$('#cf').scrollTop=y}
+function czPick(i,o){if(cz[i]!==undefined)return;cz[i]=o;czKeep()}
+function czScore(){const e=document.getElementById('czscore'),g=cfG();if(!e||!g||!g.cloze)return;const n=Object.keys(cz).length,ok=Object.entries(cz).filter(([i,o])=>g.cloze.qs[i].a===o).length;e.textContent=n?`答對 ${ok} / 已作答 ${n}(共 ${g.cloze.qs.length} 格)`:`共 ${g.cloze.qs.length} 格`}
+function czReset(){cz={};delete czOrd[cfView];renderCf();$('#cf').scrollTop=0}
