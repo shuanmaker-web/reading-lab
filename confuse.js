@@ -369,10 +369,10 @@ const CF=[
   ]}
  ]},
 
-{id:'cfg72',name:'precede / proceed / process / progress',type:'拼字相近',
- note:'precede = 在…之前(pre- 之前);proceed = 繼續進行、前往(proceed to / with);process = 過程;處理、加工;progress = 進步、進展(不可數)。',
- tip:'pre- 之前 → precede;pro- 向前 → proceed、progress;拼字:proceed 是 -ceed(雙 e),precede 是 -cede(單 e)',
- quick:[['在…之前(時間、順序)','precede'],['繼續進行(with)、前往(to)','proceed'],['一連串步驟的過程;處理資料、加工食物','process'],['進步、進展(不可數);進行中 in progress','progress']],
+{id:'cfg72',name:'precede / proceed / process / progress / proceeds',type:'拼字相近',
+ note:'precede = 在…之前(pre- 之前);proceed = 繼續進行、前往(proceed to / with);process = 過程;處理、加工;progress = 進步、進展(不可數);proceeds = (名詞,永遠用複數)收益、所得,重音在前。',
+ tip:'pre- 之前 → precede;pro- 向前 → proceed、progress;拼字:proceed 是 -ceed(雙 e),precede 是 -cede(單 e);proceed 加 s 變名詞 proceeds = 收益(賣東西「進來」的錢)',
+ quick:[['在…之前(時間、順序)','precede'],['繼續進行(with)、前往(to)','proceed'],['一連串步驟的過程;處理資料、加工食物','process'],['進步、進展(不可數);進行中 in progress','progress'],['義賣、活動、銷售得到的收益(複數名詞)','proceeds']],
  words:[
   {w:'precede',pos:'vt.',zh:'在…之前、先於',forms:'precede – preceded – preceded;adj. preceding;n. precedent(先例)',
    core:'及物動詞,直接接受詞:A precede B = A 在 B 之前。被動 B is preceded by A。pre- = 之前。',
@@ -389,14 +389,19 @@ const CF=[
   {w:'progress',pos:'n. / vi.',zh:'進步、進展;前進',forms:'n. progress(不可數);vi. progress – progressed;adj. progressive',
    core:'名詞不可數,不加 a、不加 s:make progress。in progress = 進行中。動詞(重音在後)= 進展、進步。',
    pats:['make (great) progress in… 在…方面(大有)進步','in progress 進行中','the progress of technology 科技的進步','as time progressed 隨著時間推移'],
-   ex:[['Amy has made great [[progress]] in her English this year.','艾咪今年英文大有進步。'],['The meeting is still in [[progress]].','會議還在進行中。']]}
+   ex:[['Amy has made great [[progress]] in her English this year.','艾咪今年英文大有進步。'],['The meeting is still in [[progress]].','會議還在進行中。']]},
+  {w:'proceeds',pos:'n.(複數)',zh:'收益、所得',forms:'永遠用複數,動詞用複數(The proceeds are…);重音在前 PRO-ceeds,動詞 proceed 重音在後',
+   core:'賣東西、辦活動之後「進來的錢」,常見於義賣、慈善活動:the proceeds from / of… = …的收益。和動詞 proceed(繼續進行)拼字幾乎一樣,只差字尾 s,詞性和重音都不同。',
+   pats:['the proceeds from the sale 銷售所得','All proceeds will go to… 所有收益將捐給…','donate the proceeds to… 把收益捐給…','a share of the proceeds 收益的一部分'],
+   ex:[['All [[proceeds]] from the concert will go to children in need.','這場音樂會的所有收益都將捐給需要幫助的孩子。'],['The students donated the [[proceeds]] of their bake sale to an animal shelter.','學生們把烘焙義賣的收益捐給動物收容所。']]}
  ],
  traps:[
   ['He has made a great progress in math.','He has made great [[progress]] in math.','progress 不可數,不加 a、不加 s。'],
   ['Let\'s proceed the discussion.','Let\'s [[proceed]] with the discussion.','proceed 不接受詞,繼續進行某事要用 proceed with。'],
   ['Lightning always proceeds thunder.','Lightning always [[precedes]] thunder.','「在…之前」→ precede(pre- 之前);proceed 是繼續、前往。'],
   ['We will procede with the plan.','We will [[proceed]] with the plan.','拼字:proceed 是 -ceed(雙 e);precede 才是 -cede。'],
-  ['She is in the progress of moving to Tainan.','She is in the [[process]] of moving to Tainan.','「在…的過程中」→ in the process of + V-ing;in progress 是「進行中」。']
+  ['She is in the progress of moving to Tainan.','She is in the [[process]] of moving to Tainan.','「在…的過程中」→ in the process of + V-ing;in progress 是「進行中」。'],
+  ['All the proceed from the sale was given to charity.','All the [[proceeds]] from the sale were given to charity.','「收益」永遠用複數 proceeds,動詞也用複數 were。']
  ],
  mcq:[
   {q:'A short speech will ___ the dinner.',a:'precede',o:['proceed','precede','process','progress'],zh:'晚餐之前會先有一段簡短的致詞。',why:'在…之前 → precede + 受詞;will 後面用原形。'},
@@ -410,7 +415,9 @@ const CF=[
   {q:'We are still in the ___ of choosing a new school.',a:'process',o:['progress','process','procedure','proceeds'],zh:'我們還在挑選新學校的過程中。',why:'in the process of + V-ing = 在…的過程中。',add:1},
   {q:'The meeting is in ___; please wait outside.',a:'progress',o:['process','progress','proceed','precede'],zh:'會議正在進行中,請在外面等候。',why:'in progress = 進行中。',add:1},
   {q:'Despite the heavy rain, the workers ___ with the construction.',a:'proceeded',o:['preceded','processed','proceeded','progressed'],zh:'儘管下大雨,工人們仍繼續施工。',why:'繼續進行某事 → proceed with + N;過去式 proceeded。',add:1},
-  {q:'In the ___ chapter, the writer explains why the war began.',a:'preceding',o:['proceeding','preceding','processing','progressing'],zh:'在前一章裡,作者說明了戰爭爆發的原因。',why:'preceding = 前面的、先前的。',add:1}
+  {q:'In the ___ chapter, the writer explains why the war began.',a:'preceding',o:['proceeding','preceding','processing','progressing'],zh:'在前一章裡,作者說明了戰爭爆發的原因。',why:'preceding = 前面的、先前的。',add:1},
+  {q:'All ___ from the charity concert will go to children in need.',a:'proceeds',o:['processes','proceeds','progress','precedes'],zh:'這場慈善音樂會的所有收益都將捐給需要幫助的孩子。',why:'收益 → proceeds(永遠用複數)。',add:1},
+  {q:'The class sold cookies and donated the ___ to a local animal shelter.',a:'proceeds',o:['progress','process','proceeds','procedure'],zh:'這個班級賣餅乾,並把收益捐給當地的動物收容所。',why:'賣東西得到的錢 → the proceeds;donate A to B。',add:1}
  ],
  tr:[
   {topic:'學習與進步',items:[
@@ -444,6 +451,11 @@ const CF=[
    {zh:'新捷運線的工程正在進行中,預計明年完工。',
     en:['Construction of the new MRT line is in [[progress]] and is expected to be completed next year.','The city is in the [[process]] of building a new MRT line, which is expected to be finished next year.'],
     keys:[['正在進行中','be in progress / be in the process of + V-ing'],['預計明年完工','be expected to be completed next year']]}
+  ]},
+  {topic:'公益活動',items:[
+   {zh:'這場義賣的所有收益都將捐給當地的動物收容所。',
+    en:['All (the) [[proceeds]] from the charity sale will be donated to the local animal shelter.','The charity sale will donate all of its [[proceeds]] to a local animal shelter.'],
+    keys:[['義賣','charity sale'],['收益','proceeds(永遠用複數)'],['捐給…','be donated to… / donate… to…']]}
   ]}
  ]},
 
