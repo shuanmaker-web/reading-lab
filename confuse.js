@@ -905,6 +905,86 @@ const CF=[
     en:['To [[shed]] a few kilograms before the competition, he gave up the habit of eating late-night snacks.','He broke his habit of having midnight snacks so that he could [[shed]] a few kilos before the game.'],
     keys:[['減掉幾公斤','shed a few kilograms'],['戒掉…的習慣','give up / break the habit of V-ing'],['宵夜','late-night snacks']]}
   ]}
+ ]},
+{id:'cfx2',name:'valid / reliable / liable / viable / feasible / credible',type:'拼字相近',
+ note:'都是 -able / -ible 結尾的形容詞,拼字或意思很像。valid = 有效的、站得住腳的;reliable = 可靠的、可以依靠;liable = 要負(法律)責任、容易…;viable = 行得通、能長久維持;feasible = 做得到、可執行;credible = 說法讓人相信、可信的。',
+ tip:'reliable = rely + able,可以依靠;拿掉 re- 變 liable,要負責;viable 的 vi- = life,活得下去;feasible 做得到;credible 的 cred- = believe,讓人相信;valid 有效',
+ quick:[['證件、票券、理由「有效、成立」','valid'],['人、機器、資料來源「可靠、靠得住」','reliable'],['要負責(be liable for…);容易…(be liable to V)','liable'],['方案能長久運作、存活(viable alternative)','viable'],['計畫在執行上做得到(It is feasible to V)','feasible'],['說法、證人、證據「讓人相信」','credible']],
+ words:[
+  {w:'valid',pos:'adj.',zh:'有效的、合理的、站得住腳的',forms:'n. validity;v. validate;反義 invalid',
+   core:'依照規定或邏輯「成立」:證件、票券在期限內有效;理由、論點合理。',
+   pats:['a valid passport / ticket 有效的護照/票','be valid for three months 有效期三個月','a valid point / reason / argument 有道理的論點/理由','no longer valid 不再有效'],
+   ex:[['This ticket is [[valid]] for one month.','這張票的有效期限是一個月。'],['You have made a [[valid]] point.','你提出了一個有道理的看法。']]},
+  {w:'reliable',pos:'adj.',zh:'可靠的、可信賴的',forms:'n. reliability;v. rely on;反義 unreliable',
+   core:'來自 rely(依靠):一再表現穩定,可以放心依靠。可以形容人、機器、交通工具、資料來源。',
+   pats:['a reliable friend 可靠的朋友','a reliable source of information 可靠的消息來源','reliable data 可靠的數據','reliable public transportation 可靠的大眾運輸'],
+   ex:[['My old car is still very [[reliable]].','我的舊車還是很可靠。'],['Always check whether the website is a [[reliable]] source.','一定要確認那個網站是不是可靠的來源。']]},
+  {w:'liable',pos:'adj.',zh:'(法律上)應負責的;容易…的',forms:'n. liability(責任;負擔)',
+   core:'兩個主要用法:be liable for… = 對…負(法律)責任;be liable to V = 容易…(多半是不好的事)。和 reliable 只差 re-,意思完全不同。',
+   pats:['be liable for the damage 要為損壞負責','be held liable for… 被認定要對…負責','be liable to V 容易…','be liable to catch a cold 容易感冒'],
+   ex:[['Drivers are [[liable]] for any damage they cause.','駕駛要為自己造成的任何損害負責。'],['People who lack sleep are [[liable]] to make mistakes.','睡眠不足的人容易犯錯。']]},
+  {w:'viable',pos:'adj.',zh:'可行的、能長久維持的;(生物)能存活的',forms:'n. viability',
+   core:'vi- 和 vital、vitamin 一樣跟「生命」有關:方案或生意「活得下去、能長久運作」。常見 a viable alternative / option / solution;economically viable。',
+   pats:['a viable alternative to… …的可行替代方案','a viable option / solution 可行的選擇/解決辦法','economically viable 在經濟上行得通','commercially viable 有商業價值、能賺錢'],
+   ex:[['Solar power has become a [[viable]] alternative to coal.','太陽能已經成為取代煤炭的可行方案。'],['The shop is no longer economically [[viable]].','這家店在經濟上已經撐不下去了。']]},
+  {w:'feasible',pos:'adj.',zh:'可行的、做得到的',forms:'n. feasibility',
+   core:'重點在「執行面做不做得到」(時間、技術、預算夠不夠)。常用 It is feasible to V。viable 則偏重「做了之後能不能長久運作」。',
+   pats:['a feasible plan 可行的計畫','It is (not) feasible to V …是(不)可行的','technically feasible 技術上可行','a feasibility study 可行性研究'],
+   ex:[['Is it [[feasible]] to finish the project in two weeks?','兩週內完成這個專案做得到嗎?'],['The plan is not [[feasible]] with such a small budget.','預算這麼少,這個計畫不可行。']]},
+  {w:'credible',pos:'adj.',zh:'可信的、讓人相信的',forms:'n. credibility;反義 incredible(難以置信的;很驚人)',
+   core:'cred- = believe(credit 也是這個字根):說法、證據、證人、消息「讓人願意相信」。reliable 強調長期表現穩定可依靠;credible 強調「聽起來可信」。',
+   pats:['a credible witness 可信的證人','credible evidence 可信的證據','a credible explanation 可信的解釋','lose credibility 失去公信力'],
+   ex:[['Her explanation sounded [[credible]], so the teacher believed her.','她的解釋聽起來可信,所以老師相信了她。'],['There is no [[credible]] evidence that the drink can cure colds.','沒有可信的證據顯示這種飲料能治好感冒。']]}
+ ],
+ traps:[
+  ['You can count on him. He is very liable.','You can count on him. He is very [[reliable]].','可以依靠 → reliable(rely + able);liable 是「要負責、容易…」。'],
+  ['Who is reliable for the damage?','Who is [[liable]] for the damage?','對損害負責 → be liable for…。'],
+  ['This coupon is viable until the end of May.','This coupon is [[valid]] until the end of May.','票券、證件「有效」→ valid。'],
+  ['The plan is valid, but we don\'t have enough money to carry it out.','The plan sounds good, but it is not [[feasible]] without enough money.','說「做不做得到」→ feasible;valid 是合理、有效。'],
+  ['Her story was incredible, so the police believed her.','Her story was [[credible]], so the police believed her.','incredible 是「難以置信」;讓人相信 → credible。']
+ ],
+ mcq:[
+  {q:'Your passport must be ___ for at least six months when you enter the country.',a:'valid',o:['viable','valid','liable','credible'],zh:'入境時,你的護照必須還有至少六個月的效期。',why:'證件「有效」→ valid。',add:1},
+  {q:'Online forums are not always a ___ source of medical information.',a:'reliable',o:['liable','feasible','reliable','valid'],zh:'網路論壇不一定是可靠的醫療資訊來源。',why:'可靠的消息來源 → a reliable source。',add:1},
+  {q:'If you break the window, you will be ___ for the cost of repairs.',a:'liable',o:['reliable','liable','viable','credible'],zh:'如果你打破窗戶,你就要負擔修理的費用。',why:'對…負責 → be liable for…。',add:1},
+  {q:'After the rent doubled, the small bookstore was no longer economically ___.',a:'viable',o:['viable','credible','liable','reliable'],zh:'租金漲了一倍後,那家小書店在經濟上已經撐不下去了。',why:'生意能不能長久維持 → economically viable。',add:1},
+  {q:'With only three workers, it is not ___ to finish the job in one week.',a:'feasible',o:['credible','liable','feasible','valid'],zh:'只有三個工人,要在一週內完成這份工作是做不到的。',why:'執行上做不做得到 → It is (not) feasible to V。',add:1},
+  {q:'The witness changed his story three times, so the jury did not find him ___.',a:'credible',o:['liable','viable','feasible','credible'],zh:'證人改了三次說法,所以陪審團認為他不可信。',why:'證人、說法讓人相信 → credible。',add:1},
+  {q:'Students who stay up late are ___ to fall asleep in class.',a:'liable',o:['liable','reliable','valid','viable'],zh:'熬夜的學生容易在課堂上睡著。',why:'容易…(多半是不好的事)→ be liable to V。',add:1},
+  {q:'You have made a ___ point; we should think about the cost first.',a:'valid',o:['feasible','valid','liable','viable'],zh:'你說得有道理,我們應該先考慮成本。',why:'有道理的論點 → a valid point。',add:1},
+  {q:'My grandfather\'s old car has never broken down. It is very ___.',a:'reliable',o:['credible','valid','reliable','liable'],zh:'我爺爺的舊車從來沒拋錨過,非常可靠。',why:'機器表現穩定、靠得住 → reliable。',add:1},
+  {q:'Many people now see electric scooters as a ___ alternative to gas-powered ones.',a:'viable',o:['liable','valid','credible','viable'],zh:'現在許多人認為電動機車是取代燃油機車的可行選擇。',why:'可行的替代方案 → a viable alternative to…。',add:1},
+  {q:'Before building the new airport, the government carried out a ___ study.',a:'feasibility',o:['reliability','feasibility','liability','credibility'],zh:'興建新機場之前,政府做了可行性研究。',why:'可行性研究 → a feasibility study(feasible 的名詞)。',add:1},
+  {q:'After the scandal, the politician lost much of his ___.',a:'credibility',o:['credibility','validity','viability','liability'],zh:'醜聞爆發後,那位政治人物失去了大半的公信力。',why:'失去公信力 → lose credibility(credible 的名詞)。',add:1}
+ ],
+ tr:[
+  {topic:'資訊與判斷',items:[
+   {zh:'在網路上找資料時,我們應該先判斷消息來源是否可靠。',
+    en:['When searching for information online, we should first judge whether the source is [[reliable]].','When looking for information on the Internet, we need to decide if the sources are [[reliable]] first.'],
+    keys:[['判斷是否…','judge / decide whether…'],['消息來源','source'],['可靠的','reliable']]},
+   {zh:'他的說法聽起來不太可信,因為他提不出任何證據。',
+    en:['His claim does not sound very [[credible]] because he cannot provide any evidence.','What he said hardly seems [[credible]], since he is unable to offer any proof.'],
+    keys:[['可信的','credible'],['提出證據','provide / offer evidence']]}
+  ]},
+  {topic:'計畫與可行性',items:[
+   {zh:'這個計畫雖然聽起來很吸引人,但在有限的預算下恐怕不可行。',
+    en:['Although the plan sounds attractive, it may not be [[feasible]] with such a limited budget.','The plan sounds appealing, but I\'m afraid it is not [[feasible]] on a limited budget.'],
+    keys:[['雖然…','although…'],['(執行上)可行的','feasible'],['有限的預算','a limited budget']]},
+   {zh:'許多專家認為,再生能源是取代化石燃料的可行方案。',
+    en:['Many experts believe that renewable energy is a [[viable]] alternative to fossil fuels.','Renewable energy is considered by many experts to be a [[viable]] way to replace fossil fuels.'],
+    keys:[['再生能源','renewable energy'],['取代…的可行方案','a viable alternative to…'],['化石燃料','fossil fuels']]}
+  ]},
+  {topic:'規定與責任',items:[
+   {zh:'學生證只在學期中有效,畢業後就不能再使用了。',
+    en:['The student ID card is [[valid]] only during the school year and can no longer be used after graduation.','Student ID cards are only [[valid]] while you are in school; they cannot be used once you graduate.'],
+    keys:[['有效的','valid'],['不再…','no longer / not… any longer']]},
+   {zh:'如果寵物咬傷別人,飼主必須為所造成的傷害負責。',
+    en:['If a pet bites someone, its owner is [[liable]] for any injury caused.','Pet owners are held [[liable]] for the harm if their pets bite other people.'],
+    keys:[['對…負責','be (held) liable for…'],['所造成的傷害','the injury / harm caused']]},
+   {zh:'長時間使用手機的青少年比較容易出現睡眠問題。',
+    en:['Teenagers who use their phones for long hours are more [[liable]] to have sleep problems.','Teens who spend a lot of time on their phones are more [[liable]] to suffer from sleep problems.'],
+    keys:[['容易…','be liable to V'],['長時間使用','use… for long hours / spend a lot of time on…'],['睡眠問題','sleep problems']]}
+  ]}
  ]}
 
 ];
