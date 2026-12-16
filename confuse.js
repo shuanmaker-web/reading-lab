@@ -370,14 +370,18 @@ const CF=[
  ]},
 
 {id:'cfg72',name:'precede / proceed / process / progress',type:'拼字相近',
- note:'precede = 在…之前(pre- 之前);proceed = 繼續進行、前往(proceed to / with);process = 過程;處理、加工;progress = 進步、進展(不可數);proceeds = (名詞,永遠用複數)收益、所得,重音在前。',
+ note:'precede = 在…之前(pre- 之前);proceed = 繼續進行、前往(proceed to / with);process = 過程;處理、加工;progress = 進步、進展(不可數);proceeds = (名詞,永遠用複數)收益、所得,重音在前;precedent = (名詞)先例,unprecedented = 前所未有的。',
  tip:'pre- 之前 → precede;pro- 向前 → proceed、progress;拼字:proceed 是 -ceed(雙 e),precede 是 -cede(單 e);proceed 加 s 變名詞 proceeds = 收益(賣東西「進來」的錢)',
- quick:[['在…之前(時間、順序)','precede'],['繼續進行(with)、前往(to)','proceed'],['一連串步驟的過程;處理資料、加工食物','process'],['進步、進展(不可數);進行中 in progress','progress'],['義賣、活動、銷售得到的收益(複數名詞)','proceeds']],
+ quick:[['在…之前(時間、順序)','precede'],['繼續進行(with)、前往(to)','proceed'],['一連串步驟的過程;處理資料、加工食物','process'],['進步、進展(不可數);進行中 in progress','progress'],['義賣、活動、銷售得到的收益(複數名詞)','proceeds'],['以前發生過、可參考的例子(set a precedent);前所未有 unprecedented','precedent']],
  words:[
   {w:'precede',pos:'vt.',zh:'在…之前、先於',forms:'precede – preceded – preceded;adj. preceding;n. precedent(先例)',
    core:'及物動詞,直接接受詞:A precede B = A 在 B 之前。被動 B is preceded by A。pre- = 之前。',
    pats:['A precede B A 在 B 之前','be preceded by… 之前先有…','the preceding day / chapter 前一天/前一章','unprecedented 前所未有的'],
-   ex:[['A short speech will [[precede]] the dinner.','晚餐之前會先有一段簡短的致詞。'],['The storm was [[preceded]] by strong winds.','暴風雨來臨之前先颳起了強風。']]},
+   ex:[['A short speech will [[precede]] the dinner.','晚餐之前會先有一段簡短的致詞。'],['The storm was [[preceded]] by strong winds.','暴風雨來臨之前先颳起了強風。']],
+   sub:{w:'precedent',pos:'n.',zh:'先例、前例',forms:'n.(可數);adj. unprecedented(前所未有的)',
+    core:'發音 /ˈprɛsɪdənt/,重音在前,聽起來很像 president(總統),拼字要小心。pre-(之前)+ cede(走)→ 以前發生過、可以拿來當依據的事 = 先例。形容詞 unprecedented = 前所未有的,閱讀測驗很常見。',
+    pats:['set a precedent 開先例','set a bad / dangerous precedent 開了不好的先例','there is no precedent for… …沒有前例','unprecedented 前所未有的'],
+    ex:[['The court\'s decision set an important [[precedent]] for similar cases.','法院的判決為類似案件立下了重要的先例。'],['The city faced an [[unprecedented]] heat wave last summer.','這座城市去年夏天遭遇了前所未有的熱浪。']]}},
   {w:'proceed',pos:'vi.',zh:'繼續進行、(接著)前往',forms:'proceed – proceeded – proceeded;n. procedure(程序)、proceeds(收益)',
    core:'不及物動詞,不直接接受詞:proceed with + 事情(繼續進行)、proceed to + 地點(前往)、proceed to V(接著做)。拼字是 -ceed,兩個 e。',
    pats:['proceed with the plan 繼續進行計畫','proceed to Gate 5 前往 5 號登機門','proceed to V 接著做…','proceed as planned 照計畫進行'],
@@ -401,7 +405,8 @@ const CF=[
   ['Lightning always proceeds thunder.','Lightning always [[precedes]] thunder.','「在…之前」→ precede(pre- 之前);proceed 是繼續、前往。'],
   ['We will procede with the plan.','We will [[proceed]] with the plan.','拼字:proceed 是 -ceed(雙 e);precede 才是 -cede。'],
   ['She is in the progress of moving to Tainan.','She is in the [[process]] of moving to Tainan.','「在…的過程中」→ in the process of + V-ing;in progress 是「進行中」。'],
-  ['All the proceed from the sale was given to charity.','All the [[proceeds]] from the sale were given to charity.','「收益」永遠用複數 proceeds,動詞也用複數 were。']
+  ['All the proceed from the sale was given to charity.','All the [[proceeds]] from the sale were given to charity.','「收益」永遠用複數 proceeds,動詞也用複數 were。'],
+  ['If we let him leave early, it will set a bad president.','If we let him leave early, it will set a bad [[precedent]].','開先例 → set a precedent;president(總統)發音很像,但拼字和意思都不同。']
  ],
  mcq:[
   {q:'A short speech will ___ the dinner.',a:'precede',o:['proceed','precede','process','progress'],zh:'晚餐之前會先有一段簡短的致詞。',why:'在…之前 → precede + 受詞;will 後面用原形。'},
@@ -417,7 +422,9 @@ const CF=[
   {q:'Despite the heavy rain, the workers ___ with the construction.',a:'proceeded',o:['preceded','processed','proceeded','progressed'],zh:'儘管下大雨,工人們仍繼續施工。',why:'繼續進行某事 → proceed with + N;過去式 proceeded。',add:1},
   {q:'In the ___ chapter, the writer explains why the war began.',a:'preceding',o:['proceeding','preceding','processing','progressing'],zh:'在前一章裡,作者說明了戰爭爆發的原因。',why:'preceding = 前面的、先前的。',add:1},
   {q:'All ___ from the charity concert will go to children in need.',a:'proceeds',o:['processes','proceeds','progress','precedes'],zh:'這場慈善音樂會的所有收益都將捐給需要幫助的孩子。',why:'收益 → proceeds(永遠用複數)。',add:1},
-  {q:'The class sold cookies and donated the ___ to a local animal shelter.',a:'proceeds',o:['progress','process','proceeds','procedure'],zh:'這個班級賣餅乾,並把收益捐給當地的動物收容所。',why:'賣東西得到的錢 → the proceeds;donate A to B。',add:1}
+  {q:'The class sold cookies and donated the ___ to a local animal shelter.',a:'proceeds',o:['progress','process','proceeds','procedure'],zh:'這個班級賣餅乾,並把收益捐給當地的動物收容所。',why:'賣東西得到的錢 → the proceeds;donate A to B。',add:1},
+  {q:'If we let one student hand in homework late, it will set a bad ___ for the rest of the class.',a:'precedent',o:['procedure','precedent','progress','process'],zh:'如果讓一個學生遲交作業,就會給班上其他人開了不好的先例。',why:'開先例 → set a precedent(可數名詞)。',add:1},
+  {q:'The flood caused ___ damage; nothing like it had happened in the past 100 years.',a:'unprecedented',o:['processed','unprecedented','proceeding','progressive'],zh:'這場水災造成前所未有的損害,過去一百年來從未發生過類似的事。',why:'前所未有的 → unprecedented。',add:1}
  ],
  tr:[
   {topic:'學習與進步',items:[
@@ -456,6 +463,14 @@ const CF=[
    {zh:'這場義賣的所有收益都將捐給當地的動物收容所。',
     en:['All (the) [[proceeds]] from the charity sale will be donated to the local animal shelter.','The charity sale will donate all of its [[proceeds]] to a local animal shelter.'],
     keys:[['義賣','charity sale'],['收益','proceeds(永遠用複數)'],['捐給…','be donated to… / donate… to…']]}
+  ]},
+  {topic:'先例與歷史',items:[
+   {zh:'這場疫情對全球經濟造成了前所未有的衝擊。',
+    en:['The pandemic had an [[unprecedented]] impact on the global economy.','The pandemic affected the world economy in an [[unprecedented]] way.'],
+    keys:[['前所未有的','unprecedented'],['對…造成衝擊','have an impact on… / affect…'],['全球經濟','the global / world economy']]},
+   {zh:'學校從來沒有讓學生帶寵物上學的先例。',
+    en:['There is no [[precedent]] for students bringing pets to school.','The school has never let students bring pets to school, so there is no [[precedent]] for it.'],
+    keys:[['沒有…的先例','there is no precedent for + N / V-ing'],['讓學生…','let / allow students to V']]}
   ]}
  ]},
 
